@@ -1,0 +1,62 @@
+{
+  "brand": "Cocina Lenta",
+  "nav": [
+    { "label": "Inicio", "href": "#inicio" },
+    { "label": "Cursos", "href": "#tarjetas" },
+    { "label": "Sobre nosotros", "href": "#sobre" },
+    { "label": "Contacto", "href": "#contacto" }
+  ],
+  "hero": {
+    "title": "Cocina simple, sabores reales",
+    "subtitle": "Recetas claras, ingredientes honestos y técnicas básicas para cocinar mejor cada día.",
+    "cta": { "label": "Ver recetas", "href": "#tarjetas" },
+    "secondary": { "label": "Suscribirme", "href": "#contacto" }
+  },
+  "cardsTitle": "Recetas esenciales",
+  "cardsSubtitle": "Cuatro preparaciones clásicas para dominar lo básico.",
+  "cards": [
+    {
+      "id": 1,
+      "icon": "🍲",
+      "title": "Sopa de verduras",
+      "text": "Caldo limpio, vegetales de estación y cocción lenta.",
+      "tag": "Diario"
+    },
+    {
+      "id": 2,
+      "icon": "🍞",
+      "title": "Pan rápido",
+      "text": "Masa simple, reposo corto y horneado uniforme.",
+      "tag": "Básico"
+    },
+    {
+      "id": 3,
+      "icon": "🥗",
+      "title": "Ensalada tibia",
+      "text": "Texturas suaves con aderezo de limón y aceite.",
+      "tag": "Ligero"
+    },
+    {
+      "id": 4,
+      "icon": "🍎",
+      "title": "Compota de manzana",
+      "text": "Dulzor natural, canela y cocción sin prisa.",
+      "tag": "Postre"
+    }
+  ],
+  "info": {
+    "title": "Cocina consciente",
+    "text": "Menos pasos, mejores decisiones y un resultado consistente.",
+    "bullets": [
+      "Ingredientes locales y de temporada",
+      "Tiempos claros y sin complicaciones",
+      "Técnicas reutilizables"
+    ]
+  },
+  "contact": {
+    "title": "Recibe nuevas recetas",
+    "text": "Un correo semanal con ideas simples y útiles.",
+    "button": "Suscribirme"
+  },
+  "footer": "© 2026 Cocina Lenta. Todos los derechos reservados."
+}
